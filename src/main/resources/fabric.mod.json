@@ -3,15 +3,19 @@
   "id": "spilled",
   "version": "${version}",
   "name": "Spilled",
-  "description": "",
-  "authors": [],
-  "contact": {},
+  "description": "Poison Stuff<3",
+  "authors": [
+    "maxmag_change aka Max"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/spilled"
+  },
   "license": "All-Rights-Reserved",
   "icon": "assets/spilled/icon.png",
   "environment": "*",
   "entrypoints": {
     "client": [
-      "maxmag_change.spilled.client.SpilledClient"
+      "maxmag_change.spilled.SpilledClient"
     ],
     "main": [
       "maxmag_change.spilled.Spilled"
@@ -24,5 +28,8 @@
     "fabricloader": ">=${loader_version}",
     "fabric": "*",
     "minecraft": "${minecraft_version}"
+  },
+  "suggests": {
+    "another-mod": "Enchanted Warfare"
   }
 }

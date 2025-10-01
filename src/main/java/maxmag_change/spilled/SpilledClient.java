@@ -1,4 +1,4 @@
-package maxmag_change.spilled.client;
+package maxmag_change.spilled;
 
 import net.fabricmc.api.ClientModInitializer;
 
