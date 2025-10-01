@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "spilled",
+  "version": "${version}",
+  "name": "Spilled",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/spilled/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "maxmag_change.spilled.client.SpilledClient"
+    ],
+    "main": [
+      "maxmag_change.spilled.Spilled"
+    ]
+  },
+  "mixins": [
+    "spilled.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
