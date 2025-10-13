@@ -12,7 +12,7 @@
   },
   "license": "All-Rights-Reserved",
   "icon": "assets/spilled/icon.png",
-  "environment": "*",
+  "environment": "server",
   "entrypoints": {
     "main": [
       "maxmag_change.spilled.Spilled"
