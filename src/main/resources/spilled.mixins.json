@@ -4,7 +4,8 @@
   "package": "maxmag_change.spilled.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
-    "ItemMixin"
+    "ItemMixin",
+    "WolfEntityMixin"
   ],
   "client": [
   ],

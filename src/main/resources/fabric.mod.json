@@ -3,7 +3,7 @@
   "id": "spilled",
   "version": "${version}",
   "name": "Spilled",
-  "description": "Poison Stuff<3",
+  "description": "Poison Stuff <3",
   "authors": [
     "maxmag_change aka Max"
   ],
@@ -14,9 +14,6 @@
   "icon": "assets/spilled/icon.png",
   "environment": "*",
   "entrypoints": {
-    "client": [
-      "maxmag_change.spilled.SpilledClient"
-    ],
     "main": [
       "maxmag_change.spilled.Spilled"
     ]
